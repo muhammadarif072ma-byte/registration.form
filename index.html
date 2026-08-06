@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>lecture 2</title>
+</head>
+<body>
+<div class="container">
+
+    <!-- Header Start -->
+
+    <div class="header">
+
+        <img src="https://www.uoh.edu.pk/paksec-2023/images/sponsorship/uoh-logo.png" alt="Logo" class="logo">
+
+        <h1>Student Registration Form</h1>
+
+        <p>
+            Please fill in all required information carefully.
+        </p>
+
+    </div>
+
+    <!-- Header End -->
+
+    <!-- Form Start -->
+
+    <form id="registrationForm">
+
+        <!-- Personal Information -->
+
+        <fieldset>
+
+            <legend>
+                Personal Information
+            </legend>
+
+            <div class="row">
+
+                <div class="input-box">
+
+                    <label for="firstName">
+                        First Name
+                    </label>
+
+                    <input
+                    type="text"
+                    id="firstName"
+                    placeholder="Enter First Name"
+                    required>
+
+                </div>
+
+                <div class="input-box">
+
+                    <label for="lastName">
+                        Last Name
+                    </label>
+
+                    <input
+                    type="text"
+                    id="lastName"
+                    placeholder="Enter Last Name"
+                    required>
+
+                </div>
+
+            </div>
+
+            <div class="row">
+
+                <div class="input-box">
+
+                    <label for="fatherName">
+                        Father Name
+                    </label>
+
+                    <input
+                    type="text"
+                    id="fatherName"
+                    placeholder="Enter Father Name"
+                    required>
+
+                </div>
+
+                <div class="input-box">
+
+                    <label for="motherName">
+                        Mother Name
+                    </label>
+
+                    <input
+                    type="text"
+                    id="motherName"
+                    placeholder="Enter Mother Name">
+
+                </div>
+
+            </div>
+
+            <div class="row">
+
+                <div class="input-box">
+
+                    <label for="dob">
+                        Date of Birth
+                    </label>
+
+                    <input
+                    type="date"
+                    id="dob"
+                    required>
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>
+                        Gender
+                    </label>
+
+                    <select id="gender">
+
+                        <option value="">
+                            Select Gender
+                        </option>
+
+                        <option>
+                            Male
+                        </option>
+
+                        <option>
+                            Female
+                        </option>
+
+                        <option>
+                            Other
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <div class="row">
+
+                <div class="input-box">
+
+                    <label>
+                        Marital Status
+                    </label>
+
+                    <select>
+
+                        <option>
+                            Select Status
+                        </option>
+
+                        <option>
+                            Single
+                        </option>
+
+                        <option>
+                            Married
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>
+                        Blood Group
+                    </label>
+
+                    <select>
+
+                        <option>Select</option>
+                        <option>A+</option>
+                        <option>A-</option>
+                        <option>B+</option>
+                        <option>B-</option>
+                        <option>AB+</option>
+                        <option>AB-</option>
+                        <option>O+</option>
+                        <option>O-</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+        </fieldset>
+        <!-- Contact Information -->
+
+<fieldset>
+
+    <legend>Contact Information</legend>
+
+    <div class="row">
+
+        <div class="input-box">
+            <label for="email">Email Address</label>
+
+            <input
+            type="email"
+            id="email"
+            placeholder="example@gmail.com"
+            required>
+        </div>
+
+        <div class="input-box">
+            <label for="phone">Phone Number</label>
+
+            <input
+            type="tel"
+            id="phone"
+            placeholder="03XXXXXXXXX"
+            required>
+        </div>
+
+    </div>
+
+    <div class="row">
+
+        <div class="input-box">
+            <label for="cnic">CNIC Number</label>
+
+            <input
+            type="text"
+            id="cnic"
+            placeholder="35202-1234567-1"
+            required>
+        </div>
+
+        <div class="input-box">
+            <label for="nationality">Nationality</label>
+
+            <input
+            type="text"
+            id="nationality"
+            placeholder="Pakistani">
+        </div>
+
+    </div>
+
+    <div class="row">
+
+        <div class="input-box">
+            <label for="city">City</label>
+
+            <input
+            type="text"
+            id="city"
+            placeholder="Enter City">
+        </div>
+
+        <div class="input-box">
+            <label for="province">Province</label>
+
+            <select id="province">
+
+                <option>Select Province</option>
+                <option>Punjab</option>
+                <option>Sindh</option>
+                <option>Khyber Pakhtunkhwa</option>
+                <option>Balochistan</option>
+                <option>Gilgit Baltistan</option>
+                <option>Azad Kashmir</option>
+
+            </select>
+
+        </div>
+
+    </div>
+
+    <div class="row">
+
+        <div class="input-box">
+            <label for="postal">Postal Code</label>
+
+            <input
+            type="number"
+            id="postal"
+            placeholder="Postal Code">
+        </div>
+
+        <div class="input-box">
+            <label for="country">Country</label>
+
+            <input
+            type="text"
+            id="country"
+            value="Pakistan"
+            readonly>
+        </div>
+
+    </div>
+
+    <div class="input-box">
+
+        <label for="address">Complete Address</label>
+
+        <textarea
+        id="address"
+        rows="5"
+        placeholder="Enter Complete Address"></textarea>
+
+    </div>
+
+</fieldset>
+<!-- Academic Information -->
+
+<fieldset>
+
+    <legend>Academic Information</legend>
+
+    <div class="row">
+
+        <div class="input-box">
+            <label for="qualification">Highest Qualification</label>
+
+            <select id="qualification" required>
+
+                <option value="">Select Qualification</option>
+                <option>Matric</option>
+                <option>Intermediate</option>
+                <option>DAE</option>
+                <option>BSCS</option>
+                <option>BSIT</option>
+                <option>BBA</option>
+                <option>MCS</option>
+                <option>MS</option>
+
+            </select>
+        </div>
+
+        <div class="input-box">
+
+            <label for="program">Degree Program</label>
+
+      …<input
+            type="text"
+            id="program"
+            placeholder="BS Computer Science">
+
+        </div>
+
+    </div>
+
+    <div class="row">
+
+        <div class="input-box">
+
+            <label for="institute">
+                School / College / University
+            </label>
+
+            <input
+            type="text"
+            id="institute"
+            placeholder="Enter Institute Name">
+
+        </div>
+
+        <div class="input-box">
+
+            <label for="studentId">
+                Student ID
+            </label>
+
+            <input
+            type="text"
+            id="studentId"
+            placeholder="Enter Student ID">
+
+        </div>
+
+    </div>
+
+    <div class="row">
+
+        <div class="input-box">
+
+            <label for="semester">
+                Semester
+            </label>
+
+            <select id="semester">
+
+                <option>Select Semester</option>
+
+                <option>1st Semester</option>
+                <option>2nd Semester</option>
+                <option>3rd Semester</option>
+                <option>4th Semester</option>
+                <option>5th Semester</option>
+                <option>6th Semester</option>
+                <option>7th Semester</option>
+                <option>8th Semester</option>
+
+            </select>
+
+        </div>
+
+        <div class="input-box">
+
+            <label for="section">
+                Section
+            </label>
+
+            <input
+            type="text"
+            id="section"
+            placeholder="A">
+
+        </div>
+
+    </div>
+
+    <div class="row">
+
+        <div class="input-box">
+
+            <label for="cgpa">
+                CGPA / Percentage
+            </label>
+
+            <input
+            type="text"
+            id="cgpa"
+            placeholder="3.90 or 90%">
+
+        </div>
+
+        <div class="input-box">
+
+            <label for="passingYear">
+                Passing Year
+            </label>
+
+            <input
+            type="number"
+            id="passingYear"
+            placeholder="2026">
+
+        </div>
+
+    </div>
+
+</fieldset>
+<!-- ========================= -->
+<!-- Part 4 : Course & Documents -->
+<!-- ========================= -->
+
+<fieldset>
+    <legend> Course & Documents</legend>
+
+    <!-- Course Selection -->
+    <label for="course">Select Course:</label><br>
+    <select id="course" name="course" required>
+        <option value="">-- Select Course --</option>
+        <option>BS Computer Science</option>
+        <option>BS Software Engineering</option>
+        <option>BS Information Technology</option>
+        <option>BBA</option>
+        <option>Electrical Engineering</option>
+        <option>Civil Engineering</option>
+    </select>
+
+    <br><br>
+
+    <!-- Skills -->
+    <label>Skills:</label><br>
+
+    <input type="checkbox" id="html" name="skills" value="HTML">
+    <label for="html">HTML</label><br>
+
+    <input type="checkbox" id="css" name="skills" value="CSS">
+    <label for="css">CSS</label><br>
+
+    <input type="checkbox" id="js" name="skills" value="JavaScript">
+    <label for="js">JavaScript</label><br>
+
+    <input type="checkbox" id="cpp" name="skills" value="C++">
+    <label for="cpp">C++</label><br>
+
+    <input type="checkbox" id="python" name="skills" value="Python">
+    <label for="python">Python</label><br>
+
+    <input type="checkbox" id="graphic" name="skills" value="Graphic Designing">
+    <label for="graphic">Graphic Designing</label>
+
+    <br><br>
+
+    <!-- Hobbies -->
+    <label for="hobbies">Hobbies:</label><br>
+    <textarea id="hobbies" name="hobbies" rows="4" cols="40"
+        placeholder="Write your hobbies..."></textarea>
+
+    <br><br>
+
+    <!-- Languages -->
+    <label>Languages Known:</label><br>
+
+    <input type="checkbox" id="urdu" name="language" value="Urdu">
+    <label for="urdu">Urdu</label><br>
+
+    <input type="checkbox" id="english" name="language" value="English">
+    <label for="english">English</label><br>
+
+    <input type="checkbox" id="arabic" name="language" value="Arabic">
+    <label for="arabic">Arabic</label><br>
+
+    <input type="checkbox" id="chinese" name="language" value="Chinese">
+    <label for="chinese">Chinese</label>
+
+    <br><br>
+
+    <!-- Upload Profile Picture -->
+    <label for="profile">Upload Profile Picture:</label><br>
+    <input type="file" id="profile" name="profile"
+        accept="image/*">
+
+    <br><br>
+
+    <!-- Upload CNIC -->
+    <label for="cnicfile">Upload CNIC:</label><br>
+    <input type="file" id="cnicfile" name="cnicfile"
+        accept=".jpg,.jpeg,.png,.pdf">
+
+    <br><br>
+
+    <!-- Upload Certificates -->
+    <label for="certificate">Upload Certificates:</label><br>
+    <input type="file" id="certificate" name="certificate"
+        accept=".pdf,.jpg,.jpeg,.png" multiple>
+
+</fieldset>
+<!-- ========================= -->
+<!-- Part 5 : Account & Security -->
+<!-- ========================= -->
+
+<fieldset>
+    <legend> Account & Security</legend>
+
+    <!-- Username -->
+    <label for="username">Username:</label><br>
+    <input type="text" id="username" name="username"
+           placeholder="Enter Username" required>
+
+    <br><br>
+
+    <!-- Email -->
+    <label for="email">Email Address:</label><br>
+    <input type="email" id="email" name="email"
+           placeholder="Enter Email" required>
+
+    <br><br>
+
+    <!-- Password -->
+    <label for="password">Password:</label><br>
+    <input type="password" id="password" name="password"
+           placeholder="Enter Password" required>
+
+    <br><br>
+
+    <!-- Confirm Password -->
+    <label for="confirmPassword">Confirm Password:</label><br>
+    <input type="password" id="confirmPassword" name="confirmPassword"
+           placeholder="Confirm Password" required>
+
+    <br><br>
+
+    <!-- Security Question -->
+    <label for="securityQuestion">Security Question:</label><br>
+    <select id="securityQuestion" name="securityQuestion" required>
+        <option value="">-- Select Security Question --</option>
+        <option>What is your favorite color?</option>
+        <option>What is your pet's name?</option>
+        <option>What is your birthplace?</option>
+        <option>What is your mother's maiden name?</option>
+        <option>What is your favorite teacher's name?</option>
+    </select>
+
+    <br><br>
+
+    <!-- Security Answer -->
+    <label for="securityAnswer">Security Answer:</label><br>
+    <input type="text" id="securityAnswer" name="securityAnswer"
+           placeholder="Enter Your Answer" required>
+
+    <br><br>
+
+    <!-- Terms & Conditions -->
+    <input type="checkbox" id="terms" name="terms" required>
+    <label for="terms">
+        I agree to the Terms & Conditions and Privacy Policy.
+    </label>
+
+    <br><br>
+
+    <!-- Buttons -->
+    <input type="submit" value="Register">
+    <input type="reset" value="Reset Form">
+
+</fieldset>
+    </form>
+    <script src="first.js">
+</script>
+</body>
+</html>

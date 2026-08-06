@@ -1,0 +1,396 @@
+/* ===========================
+   Google Font
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+
+/* ===========================
+   Universal Selector
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+
+/* ===========================
+   Body Styling
+=========================== */
+
+body{
+
+    background:linear-gradient(135deg,#0788c0,#00f2fe);
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px;
+
+}
+
+/* ===========================
+   Form Container
+=========================== */
+
+.container{
+
+    width:100%;
+    max-width:900px;
+
+    background:#ffffff;
+
+    padding:40px;
+
+    border-radius:15px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+
+}
+
+
+/* ===========================
+   Form Heading
+=========================== */
+
+.container h1{
+
+    text-align:center;
+
+    color:#0d6efd;
+
+    margin-bottom:10px;
+
+    font-size:35px;
+
+}
+
+
+.container p{
+
+    text-align:center;
+
+    color:#666;
+
+    margin-bottom:30px;
+
+    font-size:16px;
+
+}
+
+
+
+/* ===========================
+   Fieldset
+=========================== */
+
+fieldset{
+
+    border:2px solid #0d6efd;
+
+    border-radius:10px;
+
+    padding:25px;
+
+    margin-bottom:30px;
+
+}
+
+
+/* ===========================
+   Legend
+=========================== */
+
+legend{
+
+    color:#0d6efd;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    padding:0 10px;
+
+}
+
+
+/* ===========================
+   Labels
+=========================== */
+
+label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    font-weight:600;
+
+    color:#333;
+
+}
+
+
+/* ===========================
+   Input, Select & Textarea
+=========================== */
+
+input,
+select,
+textarea{
+
+    width:100%;
+
+    padding:12px;
+
+    border:1px solid #ccc;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+    margin-bottom:20px;
+
+    outline:none;
+
+    transition:0.3s;
+
+}
+
+
+/* ===========================
+   Focus Effect
+=========================== */
+
+input:focus,
+select:focus,
+textarea:focus{
+
+    border-color:#0d6efd;
+
+    box-shadow:0 0 8px rgba(13,110,253,0.3);
+
+}
+
+
+/* ===========================
+   Textarea
+=========================== */
+
+textarea{
+
+    resize:vertical;
+
+    min-height:120px;
+
+}
+
+/* ===========================
+   Radio & Checkbox
+=========================== */
+
+input[type="radio"],
+input[type="checkbox"]{
+
+    width:auto;
+
+    margin-right:8px;
+
+    cursor:pointer;
+
+}
+
+
+/* ===========================
+   File Upload
+=========================== */
+
+input[type="file"]{
+
+    border:1px solid #ccc;
+
+    padding:10px;
+
+    background:#f8f9fa;
+
+    cursor:pointer;
+
+}
+
+
+/* ===========================
+   Submit & Reset Buttons
+=========================== */
+
+input[type="submit"],
+input[type="reset"]{
+
+    width:180px;
+
+    padding:12px;
+
+    border:none;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    margin:10px;
+
+    transition:0.3s;
+
+}
+
+
+/* Submit Button */
+
+input[type="submit"]{
+
+    background:#0d6efd;
+
+    color:white;
+
+}
+
+
+/* Submit Hover */
+
+input[type="submit"]:hover{
+
+    background:#084298;
+
+}
+
+
+/* Reset Button */
+
+input[type="reset"]{
+
+    background:#dc3545;
+
+    color:white;
+
+}
+
+
+/* Reset Hover */
+
+input[type="reset"]:hover{
+
+    background:#bb2d3b;
+
+}
+
+
+
+
+/* ===========================
+   Responsive Design
+=========================== */
+
+@media (max-width:768px){
+
+    body{
+
+        padding:20px;
+
+    }
+
+    .container{
+
+        padding:25px;
+
+    }
+
+    h1{
+
+        font-size:28px;
+
+    }
+
+    legend{
+
+        font-size:18px;
+
+    }
+
+    input,
+    select,
+    textarea{
+
+        font-size:15px;
+
+    }
+
+    input[type="submit"],
+    input[type="reset"]{
+
+        width:100%;
+
+        margin:10px 0;
+
+    }
+
+}
+
+
+/* ===========================
+   Small Mobile
+=========================== */
+
+@media (max-width:480px){
+
+    .container{
+
+        padding:15px;
+
+    }
+
+    h1{
+
+        font-size:22px;
+
+    }
+
+    legend{
+
+        font-size:16px;
+
+    }
+
+    label{
+
+        font-size:14px;
+
+    }
+
+    input,
+    select,
+    textarea{
+
+        padding:10px;
+
+        font-size:14px;
+
+    }
+
+}
+
+.logo{
+    width: 100px;
+    height: 100px;
+    display: block;
+    margin: 20px auto 20px;
+}
